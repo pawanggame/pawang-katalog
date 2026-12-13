@@ -4746,6 +4746,17 @@
             ]
         },
         {
+            "id": "nostalgia_ps2_zoids_infinity_fuzors",
+            "title": "Zoids Infinity Fuzors",
+            "category": "Nostalgia PS2",
+            "cover": "Marketplace/Nostalgia PS2/Zoids Infinity Fuzors/cover.jpg",
+            "previews": [
+                "Marketplace/Nostalgia PS2/Zoids Infinity Fuzors/Zoids Infinity Fuzors 3.jpg",
+                "Marketplace/Nostalgia PS2/Zoids Infinity Fuzors/Zoids Infinity Fuzors 4.jpg",
+                "Marketplace/Nostalgia PS2/Zoids Infinity Fuzors/Zoids Infinity Fuzors 5.jpg"
+            ]
+        },
+        {
             "id": "pc_game_007_first_light",
             "title": "007 First Light",
             "category": "PC GAME",
