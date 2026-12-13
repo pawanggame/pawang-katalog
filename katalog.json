@@ -831,6 +831,24 @@
             ]
         },
         {
+            "id": "nostalgia_ps1_power_ranger_ninja_strom__japan_",
+            "title": "Power Ranger Ninja Strom (Japan)",
+            "category": "Nostalgia PS1",
+            "cover": "",
+            "previews": []
+        },
+        {
+            "id": "nostalgia_ps1_power_ranger_wild_force",
+            "title": "Power Ranger Wild Force",
+            "category": "Nostalgia PS1",
+            "cover": "Marketplace/Nostalgia PS1/Power Ranger Wild Force/cover.jpg",
+            "previews": [
+                "Marketplace/Nostalgia PS1/Power Ranger Wild Force/Power Ranger Wild Force 3.jpg",
+                "Marketplace/Nostalgia PS1/Power Ranger Wild Force/Power Ranger Wild Force 4.jpg",
+                "Marketplace/Nostalgia PS1/Power Ranger Wild Force/Power Ranger Wild Force 5.jpg"
+            ]
+        },
+        {
             "id": "nostalgia_ps1_rampage_2_universal_tour",
             "title": "Rampage 2 Universal Tour",
             "category": "Nostalgia PS1",
@@ -1425,6 +1443,13 @@
                 "Marketplace/Nostalgia PS2/Auto Modellista/Auto Modellista 5.jpg",
                 "Marketplace/Nostalgia PS2/Auto Modellista/Auto Modellista 6.jpg"
             ]
+        },
+        {
+            "id": "nostalgia_ps2_avatar_the_last_airbender",
+            "title": "Avatar The Last Airbender",
+            "category": "Nostalgia PS2",
+            "cover": "",
+            "previews": []
         },
         {
             "id": "nostalgia_ps2_avatar_the_last_airbender_into_the_inferno",
@@ -5105,6 +5130,18 @@
                 "Marketplace/PC GAME/Call of Duty 4 Modern Warfare 2007/Call of Duty 4 Modern Warfare 2007 3.jpg",
                 "Marketplace/PC GAME/Call of Duty 4 Modern Warfare 2007/Call of Duty 4 Modern Warfare 2007 4.jpg",
                 "Marketplace/PC GAME/Call of Duty 4 Modern Warfare 2007/Call of Duty 4 Modern Warfare 2007 5.jpg"
+            ]
+        },
+        {
+            "id": "pc_game_call_of_duty_black_ops_2",
+            "title": "Call of Duty Black Ops 2",
+            "category": "PC GAME",
+            "cover": "Marketplace/PC GAME/Call of Duty Black Ops 2/cover.jpg",
+            "previews": [
+                "Marketplace/PC GAME/Call of Duty Black Ops 2/Call of Duty Black Ops 2 3.jpg",
+                "Marketplace/PC GAME/Call of Duty Black Ops 2/Call of Duty Black Ops 2 4.jpg",
+                "Marketplace/PC GAME/Call of Duty Black Ops 2/Call of Duty Black Ops 2 5.jpg",
+                "Marketplace/PC GAME/Call of Duty Black Ops 2/Call of Duty Black Ops 2 6.jpg"
             ]
         },
         {
