@@ -1762,6 +1762,18 @@
             ]
         },
         {
+            "id": "nostalgia_ps2_chicken_little",
+            "title": "Chicken Little",
+            "category": "Nostalgia PS2",
+            "cover": "Marketplace/Nostalgia PS2/Chicken Little/cover.jpg",
+            "previews": [
+                "Marketplace/Nostalgia PS2/Chicken Little/Chicken Little 2.jpg",
+                "Marketplace/Nostalgia PS2/Chicken Little/Chicken Little 3.jpg",
+                "Marketplace/Nostalgia PS2/Chicken Little/Chicken Little 4.jpg",
+                "Marketplace/Nostalgia PS2/Chicken Little/Chicken Little 5.jpg"
+            ]
+        },
+        {
             "id": "nostalgia_ps2_conflict_desert_storm",
             "title": "Conflict Desert Storm",
             "category": "Nostalgia PS2",
