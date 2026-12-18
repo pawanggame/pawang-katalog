@@ -7481,6 +7481,17 @@
             ]
         },
         {
+            "id": "pc_game_spyro_reignited_trilogy",
+            "title": "Spyro Reignited Trilogy",
+            "category": "PC GAME",
+            "cover": "Marketplace/PC GAME/Spyro Reignited Trilogy/cover.jpg",
+            "previews": [
+                "Marketplace/PC GAME/Spyro Reignited Trilogy/Spyro Reignited Trilogy 2.jpg",
+                "Marketplace/PC GAME/Spyro Reignited Trilogy/Spyro Reignited Trilogy 3.jpg",
+                "Marketplace/PC GAME/Spyro Reignited Trilogy/Spyro Reignited Trilogy 5.jpg"
+            ]
+        },
+        {
             "id": "pc_game_star_fire___eternal_cycle",
             "title": "Star Fire - Eternal Cycle",
             "category": "PC GAME",
