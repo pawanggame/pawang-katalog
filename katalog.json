@@ -5168,6 +5168,18 @@
             ]
         },
         {
+            "id": "pc_game_call_of_duty_modern_warfare_3_2011",
+            "title": "Call of Duty Modern Warfare 3 2011",
+            "category": "PC GAME",
+            "cover": "Marketplace/PC GAME/Call of Duty Modern Warfare 3 2011/cover.jpg",
+            "previews": [
+                "Marketplace/PC GAME/Call of Duty Modern Warfare 3 2011/Call of Duty Modern Warfare 3 2011 3.jpg",
+                "Marketplace/PC GAME/Call of Duty Modern Warfare 3 2011/Call of Duty Modern Warfare 3 2011 4.jpg",
+                "Marketplace/PC GAME/Call of Duty Modern Warfare 3 2011/Call of Duty Modern Warfare 3 2011 5.jpg",
+                "Marketplace/PC GAME/Call of Duty Modern Warfare 3 2011/Call of Duty Modern Warfare 3 2011 6.jpg"
+            ]
+        },
+        {
             "id": "pc_game_campus_life",
             "title": "Campus Life",
             "category": "PC GAME",
@@ -5925,20 +5937,6 @@
                 "Marketplace/PC GAME/Grand Theft Auto IV The Complete Edition (GTA 4)/Grand Theft Auto IV The Complete Edition (GTA 4) 3.jpg",
                 "Marketplace/PC GAME/Grand Theft Auto IV The Complete Edition (GTA 4)/Grand Theft Auto IV The Complete Edition (GTA 4) 4.jpg",
                 "Marketplace/PC GAME/Grand Theft Auto IV The Complete Edition (GTA 4)/Grand Theft Auto IV The Complete Edition (GTA 4) 5.jpg"
-            ]
-        },
-        {
-            "id": "pc_game_grand_theft_auto_v_enhanced__gta_5_",
-            "title": "Grand Theft Auto V Enhanced (GTA 5)",
-            "category": "PC GAME",
-            "cover": "Marketplace/PC GAME/Grand Theft Auto V Enhanced (GTA 5)/cover.jpg",
-            "previews": [
-                "Marketplace/PC GAME/Grand Theft Auto V Enhanced (GTA 5)/Grand Theft Auto V _ GTA 5 2.jpg",
-                "Marketplace/PC GAME/Grand Theft Auto V Enhanced (GTA 5)/Grand Theft Auto V _ GTA 5 3.jpg",
-                "Marketplace/PC GAME/Grand Theft Auto V Enhanced (GTA 5)/Grand Theft Auto V _ GTA 5 4.jpg",
-                "Marketplace/PC GAME/Grand Theft Auto V Enhanced (GTA 5)/Grand Theft Auto V _ GTA 5 5.jpg",
-                "Marketplace/PC GAME/Grand Theft Auto V Enhanced (GTA 5)/Grand Theft Auto V _ GTA 5 6.jpg",
-                "Marketplace/PC GAME/Grand Theft Auto V Enhanced (GTA 5)/Grand Theft Auto V _ GTA 5 7.jpg"
             ]
         },
         {
